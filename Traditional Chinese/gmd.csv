@@ -1318,7 +1318,7 @@
 1236,ACHIEVEMENT_INFO_2326,侵食グリフィンを50体討伐,討伐50隻侵蝕獅鷲,ui\00_message\achievement\achievement_info.gmd,\ui\uGUIAchievement.arc,uGUIAchievement.arc,1236,
 1237,ACHIEVEMENT_INFO_2327,マンイーターを50体討伐,討伐50隻食人者,ui\00_message\achievement\achievement_info.gmd,\ui\uGUIAchievement.arc,uGUIAchievement.arc,1237,
 1238,ACHIEVEMENT_INFO_2328,ゴーストを50体討伐,討伐50隻幽靈,ui\00_message\achievement\achievement_info.gmd,\ui\uGUIAchievement.arc,uGUIAchievement.arc,1238,
-1239,ACHIEVEMENT_INFO_2329,フロスト・マキナを50体討伐,討伐50隻寒霜·機械,ui\00_message\achievement\achievement_info.gmd,\ui\uGUIAchievement.arc,uGUIAchievement.arc,1239,
+1239,ACHIEVEMENT_INFO_2329,フロスト・マキナを50体討伐,討伐50名寒霜機兵,ui\00_message\achievement\achievement_info.gmd,\ui\uGUIAchievement.arc,uGUIAchievement.arc,1239,
 1240,ACHIEVEMENT_INFO_2330,《スカージ》系エネミーを1体討伐,討伐1隻「災厄」系敵人,ui\00_message\achievement\achievement_info.gmd,\ui\uGUIAchievement.arc,uGUIAchievement.arc,1240,
 1241,ACHIEVEMENT_INFO_2331,《スカージ》系エネミーを10体討伐,討伐10隻「災厄」系敵人,ui\00_message\achievement\achievement_info.gmd,\ui\uGUIAchievement.arc,uGUIAchievement.arc,1241,
 1242,ACHIEVEMENT_INFO_2332,《スカージ》系エネミーを100体討伐,討伐100隻「災厄」系敵人,ui\00_message\achievement\achievement_info.gmd,\ui\uGUIAchievement.arc,uGUIAchievement.arc,1242,
@@ -7411,8 +7411,9 @@ NPC「約瑟夫」的選單中</COL>",ui\00_message\common\item_info.gmd,\ui\ite
 侵食症状により変色した巨大な角",角系工藝材料，因侵蝕症状而變色的巨大角,ui\00_message\common\item_info.gmd,\ui\item_info.arc,item_info.arc,1153,
 0,,"金属系のクラフト系素材
 フロスト・マキナの装甲に含まれる
-霜が付くほど超低温の金属塊","金屬系工藝材料寒霜·機械裝甲中含有的超低
-温金屬塊會結霜",ui\00_message\common\item_info.gmd,\ui\item_info.arc,item_info.arc,1154,
+霜が付くほど超低温の金属塊","金屬系工藝用材料
+寒霜機兵裝甲中所含的金屬塊
+溫度極低，表面會結霜",ui\00_message\common\item_info.gmd,\ui\item_info.arc,item_info.arc,1154,
 0,,"《魔赤島》で高い功績をあげた者に
 のみ送られる名誉ある記章
 特定武具のクラフト素材に使用できる","只有在《魔赤島》中取得高功績的人才能獲得的
@@ -50921,7 +50922,7 @@ DDON總選舉第一名
 6,ENEMY_NAME_7,ホブゴブリンファイター,大哥布林戰士,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,6,
 7,ENEMY_NAME_8,スリングホブゴブリン,投石大哥布林,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,7,
 8,ENEMY_NAME_9,ホブゴブリンリーダー,大哥布林首領,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,8,
-9,ENEMY_NAME_10,ギガン・マキナ,金屬魔像,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,9,
+9,ENEMY_NAME_10,ギガン・マキナ,巨型機兵,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,9,
 10,ENEMY_NAME_11,モゴック,蒙苟克,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,10,
 11,ENEMY_NAME_12,ジェネラルオーク,獸人將軍,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,11,
 12,ENEMY_NAME_13,キャプテンオーク,獸人隊長,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,12,
@@ -51137,7 +51138,7 @@ DDON總選舉第一名
 244,ENEMY_NAME_254,侵食ベヘモット,侵蝕貝希摩西,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,244,
 245,ENEMY_NAME_255,狂侵ベヘモット,狂侵貝希摩斯,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,245,
 246,ENEMY_NAME_257,侵食オークソルジャー,侵蝕獸人士兵,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,246,
-248,ENEMY_NAME_259,フロスト・マキナ,寒霜·機械,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,248,
+248,ENEMY_NAME_259,フロスト・マキナ,寒霜機兵,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,248,
 249,ENEMY_NAME_260,グリゴリ,格里高利,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,249,
 250,ENEMY_NAME_261,狂侵デーモン,狂侵悪魔,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,250,
 251,ENEMY_NAME_264,ニワトリ,鶏,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,251,
@@ -51256,10 +51257,10 @@ DDON總選舉第一名
 377,ENEMY_NAME_409,ウァレフォル,瓦利福爾,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,377,
 378,ENEMY_NAME_410,黒竜,黒龍,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,378,
 379,ENEMY_NAME_411,元覚者隊統率レオ,前覺者隊指揮官雷歐,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,379,
-380,ENEMY_NAME_412,ボルト・マキナ,機關槍,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,380,
+380,ENEMY_NAME_412,ボルト・マキナ,雷電機兵,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,380,
 381,ENEMY_NAME_413,レイジゴースト,雷吉鬼魂,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,381,
-383,ENEMY_NAME_415,フロスト・マキナトリニティ,寒霜·機械三位一體,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,383,
-384,ENEMY_NAME_416,ボルト・マキナトリニティ,博爾特·馬基納特里尼蒂,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,384,
+383,ENEMY_NAME_415,フロスト・マキナトリニティ,寒霜機兵·三位一體,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,383,
+384,ENEMY_NAME_416,ボルト・マキナトリニティ,雷電機兵·三位一體,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,384,
 385,ENEMY_NAME_418,暗黒の竜晶,黒暗的龍晶,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,385,
 386,ENEMY_NAME_419,祝福の結晶,祝福的結晶,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,386,
 387,ENEMY_NAME_420,強い闇を放つ暗黒竜晶,釋放強烈黒暗的暗黒龍晶,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,387,
@@ -72097,7 +72098,7 @@ aafsadfg",ui\00_message\examine_message\quest\quest_examine_q00000001.gmd,\quest
 魔道兵器ギガン・マキナを改造し配置している
 この兵器はあまりに危険なため、広場を通る
 際は周到な戦闘準備が必要となる","在宮殿前的廣場上，迪亞曼提斯派的梅爾甘
-技師改造並部署了魔道兵器吉甘·馬基納。
+技師改造並部署了魔道兵器巨型機兵。
 由於這種武器過於危險，因此在穿越廣場時
 必須做好周密的戰鬥準備。",ui\00_message\master\area12_spot_info.gmd,\ui\uGUIAreaMaster.arc,uGUIAreaMaster.arc,7,
 8,SPOT_INFO_,"亡都メルゴダ　王宮層にある廃墟
@@ -74079,7 +74080,7 @@ aafsadfg",ui\00_message\examine_message\quest\quest_examine_q00000001.gmd,\quest
 148,namedparam_276,祠の守兵,祠堂的守衛,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,148,
 149,namedparam_277,合成用ゴブリンアルケミー,合成用哥布林煉金術,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,149,
 150,namedparam_278,合成用アイ,合成用眼鏡,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,150,
-152,namedparam_280,ギガン・マキナ・カスタム,基岡機械自定義,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,152,
+152,namedparam_280,ギガン・マキナ・カスタム,巨型機兵·改,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,152,
 153,namedparam_282,クローン・ズール,克隆·祖魯,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,153,
 154,namedparam_283,先発隊長,先發隊長,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,154,
 155,namedparam_284,切込隊長,切入隊長,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,155,
@@ -74309,7 +74310,7 @@ aafsadfg",ui\00_message\examine_message\quest\quest_examine_q00000001.gmd,\quest
 382,namedparam_608,凶悪,兇悪,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,382,
 383,namedparam_609,威容の,威嚴的,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,383,
 384,namedparam_610,蒼氷のウィルム,蒼冰之巨龍,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,384,
-385,namedparam_611,赤熱のギガン・マキナ,熾熱的吉根·馬基納,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,385,
+385,namedparam_611,赤熱のギガン・マキナ,赤熱的巨型機兵,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,385,
 386,namedparam_612,石影の,石影的,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,386,
 387,namedparam_613,恐声の,恐怖聲音的,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,387,
 388,namedparam_614,黒艶の,黒亮的,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,388,
@@ -76157,8 +76158,8 @@ aafsadfg",ui\00_message\examine_message\quest\quest_examine_q00000001.gmd,\quest
 2230,namedparam_3049,満開メガトンマンドラゴラ,百萬噸級曼徳拉草盛開,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,2230,
 2231,namedparam_3050,満開メガトンハバネロ,百萬噸級哈瓦那,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,2231,
 2232,namedparam_3051,アトロポス・クイーンビー,阿特洛波斯·昆比,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,2232,
-2233,namedparam_3052,炎の傀儡ギガン・マキナ,火炎傀儡基岡·機械,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,2233,
-2234,namedparam_3053,氷の傀儡フロスト・マキナ,冰之傀儡寒霜·機械,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,2234,
+2233,namedparam_3052,炎の傀儡ギガン・マキナ,炎之傀儡·巨型機兵,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,2233,
+2234,namedparam_3053,氷の傀儡フロスト・マキナ,冰之傀儡·寒霜機兵,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,2234,
 2235,namedparam_3054,マリオネットマスターウィッチ,木偶女巫,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,2235,
 2236,namedparam_3055,暴食フットバイター,暴食足食者,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,2236,
 2237,namedparam_3056,暴食フットバイター？,暴食足部攻撃者？,ui\00_message\named\named_param.gmd,\ui\gui_cmn.arc,gui_cmn.arc,2237,
@@ -256128,8 +256129,8 @@ DDON總選舉第二名 雷歐",ui\00_message\common\item_info.gmd,\ui\item_info.
 0,,"金属系のクラフト用素材
 ギガン・マキナの装甲に含まれる
 漆黒超硬度の金属塊","金屬系工藝用材料
-金屬魔像裝甲中包含的漆黒超硬
-度金屬塊",ui\00_message\common\item_info.gmd,\ui\item_info.arc,item_info.arc,719,
+巨型機兵裝甲中所含的
+漆黑超硬金屬塊",ui\00_message\common\item_info.gmd,\ui\item_info.arc,item_info.arc,719,
 0,,"金属系のクラフト用素材
 エレクトラムをさらに錬金具で加工した秘金属","金屬系工藝用材料
 將琥珀金進一步用煉金手段加工而成的秘之金屬",ui\00_message\common\item_info.gmd,\ui\item_info.arc,item_info.arc,723,
@@ -259901,7 +259902,7 @@ DDON總選舉第二名 雷歐",ui\00_message\common\item_info.gmd,\ui\item_info.
 214,ENEMY_NAME_219,アクアジェリー,水凝膠,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,214,
 360,ENEMY_NAME_392,デス,死神,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,360,
 376,ENEMY_NAME_408,スケルトンサイクロプス・フレイム,迅雷，白骨獨眼巨人,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,376,
-382,ENEMY_NAME_414,ギガン・マキナトリニティ,熾炎·機械三位一體,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,382,
+382,ENEMY_NAME_414,ギガン・マキナトリニティ,巨型機兵·三位一體,ui\00_message\enemy\enemy_name.gmd,\ui\gui_cmn.arc,gui_cmn.arc,382,
 0,,"その言葉、聞き捨てならない！
 あんたも元は騎士だろう？","這句話、可不能當做沒聽見！
 你以前也是騎士吧？",ui\00_message\event\st0100\ev010.gmd,\event\st0100\st0100ev010.arc,st0100ev010.arc,6,
